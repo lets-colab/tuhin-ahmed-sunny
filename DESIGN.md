@@ -1,0 +1,5 @@
+# Design system — White editorial CV
+
+Direction: an open, white, professional editorial CV with a cinematic photograph and restrained image entrance; not Last Bench corporate styling. Persuade/read hybrid: identify the candidate and role immediately, then scan experience, skills, language and education before contacting. Use #FFFFFF paper, #18212A ink, #56616B secondary text, #D9DDE0 hairline, #F4F5F5 neutral wash and #25496A restrained focus accent. Georgia serif display and Arial/Helvetica body. Large negative space, linear two-column section layout, no card wall, mobile single-column, accessible anchors and reduced-motion preference. Print preserves factual CV and contact. Asset provenance: assets/portrait.webp is a cropped, compressed version of the user-supplied photograph; grayscale presentation is CSS. No generated portrait. Last Bench appears only as contact/credit.
+
+Impeccable guidance applied manually; CLI and independent reviewer not available. Verify production rendering separately.
